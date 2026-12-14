@@ -1,5 +1,5 @@
 ## Hello world
-I'm Mila Basto and I am a current undergraduate student. A few of my signal processing prototypes are pinned below.
+I'm Mila Basto and I am a current undergraduate student. Signal processing prototypes are pinned below.
 
 <!--
 **milabasto/milabasto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
