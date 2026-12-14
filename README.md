@@ -1,4 +1,4 @@
-## Hello world👋
+## Hello world
 I'm Mila Basto and I am a current undergraduate student. Featured projects are pinned below.
 
 <!--
