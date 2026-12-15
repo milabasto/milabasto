@@ -1,5 +1,5 @@
 ## Hello world👋
-I'm Mila Basto! I am a current undergraduate student and my DSP prototypes are pinned on my profile.
+I'm Mila Basto! I am a current undergraduate student. My DSP projects are pinned on my profile.
 
 
 <!--
