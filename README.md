@@ -1,5 +1,5 @@
 ## Hello world
-I'm Mila Basto and I am a current undergraduate student. My early digital signal processing (DSP) prototypes are pinned below:
+I'm Mila Basto! I am a current undergraduate student with multidisciplinary background. My early digital signal processing (DSP) prototypes are pinned below:
 
 
 <!--
