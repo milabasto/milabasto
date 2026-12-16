@@ -1,5 +1,5 @@
 ## Hello world👋
-I'm Mila Basto! I am undergraduate student learning about research computing. My current DSP projects are pinned below.
+I'm Mila Basto! I am undergraduate student learning about research computing and data. My current DSP projects are pinned below.
 
 <img width="263" height="179" alt="Screenshot 2026-12-16 134839" src="https://github.com/user-attachments/assets/0c196c07-2c7b-40ce-a2f7-b039b0fb3704" />
 <img width="210" height="179" alt="Screenshot 2026-12-16 133247" src="https://github.com/user-attachments/assets/f0744b56-9459-488c-b979-a196aa113306" />
