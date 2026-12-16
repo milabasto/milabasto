@@ -1,8 +1,7 @@
 ## Hello world👋
 I'm Mila Basto and I am a current undergraduate student. My DSP projects and computational models are pinned on my profile.
+<img width="322" height="282" alt="Screenshot 2026-12-16 133247" src="https://github.com/user-attachments/assets/f0744b56-9459-488c-b979-a196aa113306" />
 
-
-<img width="1182" height="666" alt="Screenshot 2026-12-16 132606" src="https://github.com/user-attachments/assets/379c05f0-c467-47e8-9a73-7c93dd9f5417" />
 
 
 <!--
