@@ -1,11 +1,6 @@
 ## Hello world👋
 I'm Mila Basto and I am a undergraduate student. 
 
-<img width="263" height="179" alt="Screenshot 2026-12-16 134839" src="https://github.com/user-attachments/assets/0c196c07-2c7b-40ce-a2f7-b039b0fb3704" />
-<img width="210" height="179" alt="Screenshot 2026-12-16 133247" src="https://github.com/user-attachments/assets/f0744b56-9459-488c-b979-a196aa113306" />
-<img width="250" height="179" alt="version3 2" src="https://github.com/user-attachments/assets/702d1662-f4bd-447f-a0e3-3856201557a3" />
-
-
 
 
 <!--
