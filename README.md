@@ -1,5 +1,5 @@
 ## Hello world👋
-I'm Mila Basto, a first-year undergrad.
+I'm Mila Basto, a first-year college student.
 
 
 
