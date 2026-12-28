@@ -1,6 +1,3 @@
-## Hello world👋
-I'm Mila Basto, a first-year college student.
-
 
 
 <!--
