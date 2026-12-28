@@ -1,5 +1,5 @@
 ## Hello World 👋
-I'm Mila Basto
+I'm Mila Basto, a first-year undergraduate student.
 <!--
 **milabasto/milabasto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
