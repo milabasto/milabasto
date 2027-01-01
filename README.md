@@ -1,4 +1,3 @@
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=milabasto.GWOSC-v2)
 ## Hello World 👋
 
 
