@@ -1,8 +1,7 @@
-![Java](https://shields.io)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow)
-![Python](https://shields.io)
+[![Python](https://shields.io)](https://www.python.org/)
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=milabasto.GWOSC-v2)
-![Status](https://img.shields.io/badge/Status-In_Development-orange)
 ## Hello World 👋
 
 
