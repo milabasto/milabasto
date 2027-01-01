@@ -1,3 +1,6 @@
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow)
+![Visitors](https://visitor-badge.laobi.icu/badge?page_id=milabasto.GWOSC-v2)
+![Status](https://img.shields.io/badge/Status-In_Development-orange)
 ## Hello World 👋
 
 
