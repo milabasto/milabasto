@@ -1,4 +1,8 @@
 ## Hello World 👋
+<img width="435" height="386" alt="Nine-Panel Cosmic Waveform Animation" src="https://github.com/user-attachments/assets/d4394663-2256-42d1-b868-a7415071ac0b" />
+
+
+
 
 <!--
 **milabasto/milabasto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
