@@ -1,4 +1,10 @@
 ## Hello World 👋
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow)
+![Chart.js](https://img.shields.io/badge/Chart.js-Visualization-pink)
+![GWOSC](https://img.shields.io/badge/Data-GWOSC-blue)
+
+
+
 
 
 
