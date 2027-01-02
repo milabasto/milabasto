@@ -1,4 +1,4 @@
-<img width="800" height="450" alt="typewriter-7yw8ql" src="https://github.com/user-attachments/assets/ec55670d-b40b-4cc6-bed1-255c2f9eb48a" />
+<img width="400" height="250" alt="typewriter-7yw8ql" src="https://github.com/user-attachments/assets/ec55670d-b40b-4cc6-bed1-255c2f9eb48a" />
 
 
 
